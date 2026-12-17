@@ -1,14 +1,22 @@
-"""Kitchen Perfumery: An Inspired-by Libre Recipe entry (v1 draft).
+"""Kitchen Perfumery: An Inspired-by Libre Recipe entry.
 
-Lavender-amber sketch; full note list and 30 g bottle in v2.
+Final: original inspired-by blend, every ingredient in grams for one
+30.00 g bottle (aromatics sum to 3.00 g, alcohol 27.00 g), mixing and
+maceration steps, patch-test safety note.
 """
 
 import os
 
 TEXT = (
-    "Lavender essential oil 3.5 g, orange blossom 1.5 g, jasmine 1.0 g, "
-    "vanilla 2.5 g, cedarwood 1.0 g, perfumer's alcohol 87.5 g. Mix in a "
-    "glass bottle, rest 4 weeks in the dark, patch-test before use."
+    "Original Libre-inspired perfume, 30.00 g total: lavender oil "
+    "0.25 g; mandarin oil 0.35 g; blackcurrant bud absolute 0.10 g; "
+    "petitgrain oil 0.30 g; orange blossom (neroli) 0.25 g; jasmine "
+    "absolute 0.15 g; musk accord 0.35 g; vanilla CO2 0.25 g; "
+    "cedarwood oil 0.35 g; ambergris accord 0.65 g; perfumer's "
+    "alcohol 27.00 g. Combine the aromatics in a clean glass bottle, "
+    "add alcohol, cap and gently invert. Store cool and dark 2-4 "
+    "weeks, inverting occasionally. Patch-test a little on skin "
+    "first; stop if irritation occurs, and avoid eyes."
 )
 
 LIMIT = 800
